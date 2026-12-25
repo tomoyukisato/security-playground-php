@@ -16,7 +16,9 @@
     },
     "require-dev": {
         "barryvdh/laravel-ide-helper": "^3.1",
+        "composer/pcre": "^2.1",
         "fakerphp/faker": "^1.9.1",
+        "larastan/larastan": "^2.0",
         "laravel/breeze": "^1.29",
         "laravel/pint": "^1.0",
         "laravel/sail": "^1.70",
