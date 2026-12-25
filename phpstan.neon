@@ -1,0 +1,14 @@
+# phpstan.neon
+includes: 
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    paths: 
+        - app 
+        - routes 
+        - tests
+    # レベル: 0（最も緩い）〜 9（最も厳しい）
+    # 初期導入時は level 1 から始め、実装が進むにつれて段階的に上げる
+    # 例: level 1 → 2 → 3 → 5 と上げていく
+    # 最初から高レベルにすると学習初期やBreeze導入直後に負担が大きくなる
+    level: 1
